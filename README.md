@@ -1,49 +1,31 @@
-<!-- Header artwork. Uncomment after adding assets/first-run-to-first-ship.png.
-<p align="center">
-  <img src="./assets/first-run-to-first-ship.png" alt="From first run to first ship, illustrated as a path from a code editor to a workshop table" width="100%" />
-</p>
--->
+# ![Maroti Patre](./assets/nameplate.png)
 
-# Maroti Patre
+**👋 Hey, I’m Maroti — a developer advocate and full-stack AI engineer in Pune.** I like the moment a demo stops being mine: someone forks it, changes a few lines, and gets their own idea running.
 
-**Full-stack & AI engineer · Developer advocate · Pune, India**
+[![Portfolio](https://img.shields.io/badge/Portfolio-101820?style=flat-square&logo=vercel&logoColor=00E8D8)](https://maroti.vercel.app/) [![Writing](https://img.shields.io/badge/Writing-101820?style=flat-square&logo=hashnode&logoColor=00E8D8)](https://hashnode.com/@maroti) [LinkedIn](https://www.linkedin.com/in/maroti-patre) · [Say hello](mailto:marotipatre5@gmail.com) · [Book a call](https://calendly.com/marotipatre5/quick-check-in-call)
 
-I build AI and Web3 apps, then help other developers get to their first working demo through docs, SDK support, and hands-on workshops.
+## 🔥 On GitHub
 
-**Open to** Developer Relations, Developer Support, and Full-Stack / AI Engineering roles.
+[![Total contributions, current daily streak, and longest daily streak for marotipatre](https://streak-stats.demolab.com/?user=marotipatre&theme=dark&background=101820&ring=00E8D8&fire=00E8D8&currStreakLabel=00E8D8&hide_border=true)](https://github.com/marotipatre?tab=overview)
 
-[Portfolio](https://maroti.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/maroti-patre) · [Email me](mailto:marotipatre5@gmail.com) · [Book a call](https://calendly.com/marotipatre5/quick-check-in-call)
-<!-- After adding a public copy, append: · [Résumé](./assets/maroti-patre-resume.pdf) -->
+[Explore my contribution history ↗](https://github.com/marotipatre?tab=overview) · [![GitHub followers](https://img.shields.io/github/followers/marotipatre?style=flat-square&logo=github&color=087E82)](https://github.com/marotipatre?tab=followers)
 
----
+## 🛠 From my workbench
 
-**Jump in** → [Try a project](#what-ive-shipped) · [Find a tutorial](#what-ive-taught) · [See my toolkit](#what-i-work-with)
+**[RepoLens ↗](https://repolens-neon.vercel.app/)** · Ask a codebase a question. Get an answer with the source files attached, so you can check it yourself. [Browse the code](https://github.com/marotipatre/AI-Doc-Assistant)
 
-## What I’ve shipped
+**[Algorand India Summit game ↗](https://ais-test-6qxj.vercel.app/)** · A word game built to get people talking offline. More than **500 summit attendees** found teammates and unlocked rewards together.
 
-| Project | What it does | Take a look |
-| :--- | :--- | :--- |
-| **RepoLens** | Ask a GitHub repo a question and get an answer that cites its source files. | [Demo](https://repolens-neon.vercel.app/) · [Code](https://github.com/marotipatre/AI-Doc-Assistant) |
-| **Algorand India Summit app** | A live word game that got 500+ attendees finding teammates and unlocking rewards together. | [Try the game](https://ais-test-6qxj.vercel.app/) |
-| **ArcFlow** | A cross-chain prototype for moving stablecoins and using Arc DeFi from EVM chains. | [Demo](https://eth-global-online-2026.vercel.app/) · [Code](https://github.com/marotipatre/ETHGlobal-Online-2026) |
+**[ArcFlow ↗](https://eth-global-online-2026.vercel.app/)** · A prototype for moving stablecoins from EVM chains into Arc DeFi. [Browse the code](https://github.com/marotipatre/ETHGlobal-Online-2026)
 
-## What I’ve taught
+![Python, TypeScript, FastAPI, Next.js, Node.js, PostgreSQL, Docker and Solidity](https://skillicons.dev/icons?i=py,ts,fastapi,nextjs,nodejs,postgres,docker,solidity)
 
-**1,000+ developers mentored at hackathons · 100+ colleges reached through workshops · 20+ technical articles**
+## 🎙 Beyond the keyboard
 
-At Algorand and AlgoBharat, I supported developers using SDKs and APIs and helped first-time builders deploy their apps. At Bitquery, I wrote tutorials and built sample apps around blockchain data and GraphQL.
+I’ve mentored **1,000+ developers** at hackathons, reached **100+ colleges** through workshops, and written **20+ technical articles**. If you’re building your first dapp, here are three places to start:
 
-<!-- Workshop photo. Uncomment after adding assets/workshop.jpg.
-<p align="center">
-  <img src="./assets/workshop.jpg" alt="Maroti leading an Algorand workshop with developers working on laptops" width="580" />
-</p>
--->
+- 🔌 [Connect Next.js to Algorand](https://algorandcan.hashnode.dev/connect-your-nextjsreact-dapp-to-the-algorand-blockchain-using-algosdk)
+- 🧱 [Build your first Aptos dapp](https://aptos.hashnode.dev/build-your-first-dapp-on-aptos-blockchain)
+- 🔎 [Explore USDT transfers with the Bitquery API](https://marotipatre.hashnode.dev/analyzing-usdt-token-with-bitquerys-explorer-and-api)
 
-**Build along** → [Connect a Next.js app to Algorand](https://algorandcan.hashnode.dev/connect-your-nextjsreact-dapp-to-the-algorand-blockchain-using-algosdk) · [Build your first Aptos dapp](https://aptos.hashnode.dev/build-your-first-dapp-on-aptos-blockchain) · [Query on-chain data with Bitquery](https://marotipatre.hashnode.dev/analyzing-usdt-token-with-bitquerys-explorer-and-api) · [More on Hashnode](https://hashnode.com/@maroti)
-
-## What I work with
-
-**Engineering** · Python, TypeScript, FastAPI, Next.js, Node.js, PostgreSQL, pgvector, Docker, Solidity  
-**Developer experience** · SDK and API onboarding, technical writing, live demos, workshops, hackathon mentoring
-
-<sub>Elsewhere in the builder community · ETHOnline ’23 Mantle track winner · Aptos Winter School S2 winner · Union Fellow</sub>
+🏆 **ETHOnline ’23** · Mantle track winner　🏆 **Aptos Winter School S2** · Winner　✦ **Union Fellow**
