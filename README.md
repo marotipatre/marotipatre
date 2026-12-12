@@ -1,37 +1,49 @@
-<h1 align="center">Gm 👋, I'm Web3 Developer</h1>
-<h3 align="center">A passionate student--web3 developer from India</h3>
-
-<p align="left"> <a href="https://twitter.com/maroti_ps" target="blank"><img src="https://img.shields.io/twitter/follow/maroti_ps?logo=twitter&style=for-the-badge" alt="maroti_ps" /></a> </p>
-
-- 🌱 I’m currently learning **ReactJs,PyTeal and Move**
-
-- Working on Gigster  
-
-- Working over AssetNEst - Decentralised Asset manager
-
-- 🏆 7x Hackathon Winner 
-
-- 📝 I regularly write articles on [https://hashnode.com/@maroti](https://hashnode.com/@maroti)
-
-- 💬 Ask me about **blockchains,solidity,DeFi**
-
-- Passionately building Web3 Communities, working as regional ambassador for Algorand
-
-- 📫 How to reach me **marotipatre5@gmail.com**
-  
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/maroti_ps" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="vaibhav2641" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/maroti patre" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="maroti patre" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/vaibhavspatre" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="vaibhavspatre" height="30" width="40" /></a>
+<!-- Header artwork. Uncomment after adding assets/first-run-to-first-ship.png.
+<p align="center">
+  <img src="./assets/first-run-to-first-ship.png" alt="From first run to first ship, illustrated as a path from a code editor to a workshop table" width="100%" />
 </p>
+-->
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"><a href="https://docs.soliditylang.org/en/v0.8.23/" target="_blank" rel="noreferrer"> <img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/solidity-icon.svg" alt="rust" width="40" height="40"/> </a> <a href="https://hardhat.org/" target="_blank" rel="noreferrer"> <img src="https://hardhat.org/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fhardhat-logo-dark.484eb916.svg&w=256&q=75" alt="c" width="90" height="40"/> </a><a href="https://www.rust-lang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-plain.svg" alt="rust" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a>   <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a><a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+# Maroti Patre
 
+**Full-stack & AI engineer · Developer advocate · Pune, India**
 
+I build AI and Web3 apps, then help other developers get to their first working demo through docs, SDK support, and hands-on workshops.
 
+**Open to** Developer Relations, Developer Support, and Full-Stack / AI Engineering roles.
 
+[Portfolio](https://maroti.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/maroti-patre) · [Email me](mailto:marotipatre5@gmail.com) · [Book a call](https://calendly.com/marotipatre5/quick-check-in-call)
+<!-- After adding a public copy, append: · [Résumé](./assets/maroti-patre-resume.pdf) -->
 
+---
 
+**Jump in** → [Try a project](#what-ive-shipped) · [Find a tutorial](#what-ive-taught) · [See my toolkit](#what-i-work-with)
+
+## What I’ve shipped
+
+| Project | What it does | Take a look |
+| :--- | :--- | :--- |
+| **RepoLens** | Ask a GitHub repo a question and get an answer that cites its source files. | [Demo](https://repolens-neon.vercel.app/) · [Code](https://github.com/marotipatre/AI-Doc-Assistant) |
+| **Algorand India Summit app** | A live word game that got 500+ attendees finding teammates and unlocking rewards together. | [Try the game](https://ais-test-6qxj.vercel.app/) |
+| **ArcFlow** | A cross-chain prototype for moving stablecoins and using Arc DeFi from EVM chains. | [Demo](https://eth-global-online-2026.vercel.app/) · [Code](https://github.com/marotipatre/ETHGlobal-Online-2026) |
+
+## What I’ve taught
+
+**1,000+ developers mentored at hackathons · 100+ colleges reached through workshops · 20+ technical articles**
+
+At Algorand and AlgoBharat, I supported developers using SDKs and APIs and helped first-time builders deploy their apps. At Bitquery, I wrote tutorials and built sample apps around blockchain data and GraphQL.
+
+<!-- Workshop photo. Uncomment after adding assets/workshop.jpg.
+<p align="center">
+  <img src="./assets/workshop.jpg" alt="Maroti leading an Algorand workshop with developers working on laptops" width="580" />
+</p>
+-->
+
+**Build along** → [Connect a Next.js app to Algorand](https://algorandcan.hashnode.dev/connect-your-nextjsreact-dapp-to-the-algorand-blockchain-using-algosdk) · [Build your first Aptos dapp](https://aptos.hashnode.dev/build-your-first-dapp-on-aptos-blockchain) · [Query on-chain data with Bitquery](https://marotipatre.hashnode.dev/analyzing-usdt-token-with-bitquerys-explorer-and-api) · [More on Hashnode](https://hashnode.com/@maroti)
+
+## What I work with
+
+**Engineering** · Python, TypeScript, FastAPI, Next.js, Node.js, PostgreSQL, pgvector, Docker, Solidity  
+**Developer experience** · SDK and API onboarding, technical writing, live demos, workshops, hackathon mentoring
+
+<sub>Elsewhere in the builder community · ETHOnline ’23 Mantle track winner · Aptos Winter School S2 winner · Union Fellow</sub>
