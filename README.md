@@ -10,13 +10,6 @@
 
 [Explore my contribution history ↗](https://github.com/marotipatre?tab=overview) · [![GitHub followers](https://img.shields.io/github/followers/marotipatre?style=flat-square&logo=github&color=087E82)](https://github.com/marotipatre?tab=followers)
 
-## 🛠 From my workbench
-
-**[RepoLens ↗](https://repolens-neon.vercel.app/)** · Ask a codebase a question. Get an answer with the source files attached, so you can check it yourself. [Browse the code](https://github.com/marotipatre/AI-Doc-Assistant)
-
-**[Algorand India Summit game ↗](https://ais-test-6qxj.vercel.app/)** · A word game built to get people talking offline. More than **500 summit attendees** found teammates and unlocked rewards together.
-
-**[ArcFlow ↗](https://eth-global-online-2026.vercel.app/)** · A prototype for moving stablecoins from EVM chains into Arc DeFi. [Browse the code](https://github.com/marotipatre/ETHGlobal-Online-2026)
 
 ![Python, TypeScript, FastAPI, Next.js, Node.js, PostgreSQL, Docker and Solidity](https://skillicons.dev/icons?i=py,ts,fastapi,nextjs,nodejs,postgres,docker,solidity)
 
@@ -28,4 +21,4 @@ I’ve mentored **1,000+ developers** at hackathons, reached **100+ colleges** t
 - 🧱 [Build your first Aptos dapp](https://aptos.hashnode.dev/build-your-first-dapp-on-aptos-blockchain)
 - 🔎 [Explore USDT transfers with the Bitquery API](https://marotipatre.hashnode.dev/analyzing-usdt-token-with-bitquerys-explorer-and-api)
 
-🏆 **ETHOnline ’23** · Mantle track winner　🏆 **Aptos Winter School S2** · Winner　✦ **Union Fellow**
+🏆 **20+ Hackathon Winner** ·Participated in Dubai->Bangkok->Singapore Hacks & Confs　🏆 **Aptos Winter School S2** · Winner　✦ **Union Fellow**
